@@ -19,3 +19,8 @@ The prototype documentation identifies missing automated browser tests and acces
 This is a public documentation showcase. It does not contain the private implementation or a runnable release. See [status](STATUS.md) and [roadmap](ROADMAP.md).
 
 [Demonstration and verification / Démonstration et vérification](DEMONSTRATION.md)
+
+## Research and design notes (French)
+
+- [Digital autonomy and resilience — V0 design decisions](https://github.com/sgab31/numerique-autonome-showcase/blob/main/research/decisions-conception-v0.md)
+- [Public research index](https://github.com/sgab31/sgab31/blob/main/docs/RECHERCHE.md)
