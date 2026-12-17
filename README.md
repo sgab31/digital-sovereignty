@@ -1,5 +1,7 @@
 # Digital Sovereignty
 
+[Français](README.fr.md) · [Architecture](ARCHITECTURE.md) · [Portfolio](https://github.com/sgab31)
+
 **Practical digital autonomy and resilience**
 
 A research and experimentation portfolio focused on practical control over digital tools, data and dependencies.
