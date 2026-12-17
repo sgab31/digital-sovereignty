@@ -17,3 +17,8 @@ Fonctionnement local, portabilité, formats ouverts, services remplaçables, pé
 Tests automatisés de navigateur et audit d'accessibilité encore manquants. Vitrine documentaire, pas une évaluation exhaustive de la souveraineté numérique ni une distribution logicielle.
 
 [État](STATUS.md) · [Feuille de route](ROADMAP.md).
+
+## Recherche et conception
+
+- [Autonomie et résilience numériques — décisions de conception V0](https://github.com/sgab31/numerique-autonome-showcase/blob/main/research/decisions-conception-v0.md)
+- [Index des notes publiques](https://github.com/sgab31/sgab31/blob/main/docs/RECHERCHE.md)
