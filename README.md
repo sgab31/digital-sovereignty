@@ -24,3 +24,7 @@ This is a public documentation showcase. It does not contain the private impleme
 
 - [Digital autonomy and resilience — V0 design decisions](https://github.com/sgab31/numerique-autonome-showcase/blob/main/research/decisions-conception-v0.md)
 - [Public research index](https://github.com/sgab31/sgab31/blob/main/docs/RECHERCHE.md)
+
+## Support and contribute
+
+You can contribute feedback, ideas or code. To explore other ways to support my independent work, visit [the contribution page](https://stephan-gabrielli.fr/contribuer/).
