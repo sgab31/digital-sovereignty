@@ -22,3 +22,7 @@ Tests automatisés de navigateur et audit d'accessibilité encore manquants. Vit
 
 - [Autonomie et résilience numériques — décisions de conception V0](https://github.com/sgab31/numerique-autonome-showcase/blob/main/research/decisions-conception-v0.md)
 - [Index des notes publiques](https://github.com/sgab31/sgab31/blob/main/docs/RECHERCHE.md)
+
+## Soutenir et contribuer
+
+Vos retours, idées et contributions au code sont bienvenus. Pour découvrir les autres façons de soutenir mon travail indépendant, consultez [la page de contribution](https://stephan-gabrielli.fr/contribuer/).
